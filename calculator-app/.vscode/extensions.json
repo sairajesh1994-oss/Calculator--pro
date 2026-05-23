@@ -1,0 +1,9 @@
+{
+    "recommendations": [
+        "redhat.java",
+        "visualstudioexptteams.vscodeintellicode",
+        "vmware.vscode-spring-boot",
+        "pivotal.vscode-spring-boot",
+        "SonarSource.sonarlint-vscode"
+    ]
+}

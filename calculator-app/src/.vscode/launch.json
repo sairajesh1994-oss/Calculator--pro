@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Debug CalculatorApplication",
+      "request": "launch",
+      "mainClass": "com.demo.calculator.CalculatorApplication",
+      "projectName": "calculator-app",
+      "args": "",
+      "vmArgs": "",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
